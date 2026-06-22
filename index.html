@@ -1,0 +1,70 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Store</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="heading">
+        <h1>Product Store</h1>
+    </div>
+
+    <div class="searchBar">
+        <input type="text" id="search-input" placeholder="Search Product">
+    </div>
+
+    <div class="category-buttons">
+        <button class="category-btn active" data-category="all">All</button>
+        <button class="category-btn" data-category="beauty">Beauty</button>
+        <button class="category-btn" data-category="fragrances">Fragrances</button>
+        <button class="category-btn" data-category="furniture">Furniture</button>
+        <button class="category-btn" data-category="groceries">Groceries</button>
+    </div>
+
+    <div class="products" id="products-container">
+
+        <template id="product-template">
+            <div class="card">
+
+                <img class="product-image" alt="Product">
+
+                <h2 class="product-title"></h2>
+
+                <p class="product-category"></p>
+
+                <p class="product-price"></p>
+
+                <p class="product-rating"></p>
+
+            </div>
+        </template>
+
+    </div>
+
+    <div class="details" id="product-details">
+
+        <h2>Product Details</h2>
+
+        <img id="detail-image" alt="Product">
+
+        <h3 id="detail-title"></h3>
+
+        <p id="detail-description"></p>
+
+        <p><strong>Brand:</strong> <span id="detail-brand"></span></p>
+
+        <p><strong>Price:</strong> $<span id="detail-price"></span></p>
+
+        <p><strong>Rating:</strong> <span id="detail-rating"></span></p>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
